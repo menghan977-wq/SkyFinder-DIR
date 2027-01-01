@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.Rhistory
+
+# Local image collection, archived experiments and model weights
+/data/skyfinder/
+/archive/
+/final_results_backup/
+*.pth.tar
+*.pth.tar.tmp
+/outputs/core5_90ep/**/*.tar.gz
