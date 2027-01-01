@@ -1,7 +1,7 @@
-# 项目提交约定
+# Repository workflow
 
-每完成一次独立的项目修改，检查本次改动，执行与改动相关的验证，并创建一次本地 Git 提交。若用户已手动修改项目并要求记录，按同一流程提交指定改动。
+Work directly in this repository. The publication branch is main and its remote is origin. Use git ls-files to see which paths are published. New files require an explicit decision to include them.
 
-按路径暂存和提交本次任务涉及的文件，保留其他工作区和暂存区改动。提交信息应简明说明修改内容。只读操作无需提交。
+After each independent change, inspect the diff, run the relevant checks, and commit the task's files with a descriptive message. Preserve unrelated changes and existing staged work. Read-only tasks do not require a commit.
 
-完成后向用户报告提交哈希和验证结果。若提交失败，说明原因。
+Push completed commits to origin/main and verify the remote revision. Report the commit hash and validation results, including any push failure. The local macOS sync job also checks for manually saved changes to tracked files once per minute while the user is logged in. It pauses when the index contains staged changes or a Git operation is in progress.
