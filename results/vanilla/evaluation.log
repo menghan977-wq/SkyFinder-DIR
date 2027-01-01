@@ -1,0 +1,27 @@
+2026-10-14 00:50:39,723 | Args: Namespace(lds=False, lds_kernel='gaussian', lds_ks=9, lds_sigma=1, fds=False, fds_kernel='gaussian', fds_ks=9, fds_sigma=1, start_update=0, start_smooth=1, bucket_num=79, bucket_start=0, fds_mmt=0.9, reweight='none', retrain_fc=False, dataset='skyfinder', data_dir='/workspace/Yuzhe_Yang_Home_Test/data', csv_path='/workspace/Yuzhe_Yang_Home_Test/skyfinder-dir/data/skyfinder.csv', train_csv_path='', model='resnet50', store_root='/workspace/Yuzhe_Yang_Home_Test/outputs/core5_90ep_test', store_name='vanilla', run_name='vanilla', overwrite=False, gpu=None, device='cuda', optimizer='adam', loss='l1', lr=0.001, epoch=90, momentum=0.9, weight_decay=0.0001, schedule=[60, 80], batch_size=256, print_freq=10, img_size=224, workers=8, seed=0, resume='/workspace/Yuzhe_Yang_Home_Test/skyfinder-dir/checkpoint/core5_90ep/vanilla/ckpt.best.pth.tar', allow_schedule_change=False, pretrained='', evaluate=True, statistical_baselines=False, baseline_output='./data/statistical_baseline_results.csv', augment=True, start_epoch=0, best_loss=100000.0)
+2026-10-14 00:50:39,724 | Store name: vanilla
+2026-10-14 00:50:39,754 | Training device: cuda
+2026-10-14 00:50:39,755 | =====> Preparing data...
+2026-10-14 00:50:39,756 | File (.csv): /workspace/Yuzhe_Yang_Home_Test/skyfinder-dir/data/skyfinder.csv
+2026-10-14 00:50:40,119 | Training data size: 77504
+2026-10-14 00:50:40,120 | Validation data size: 1771
+2026-10-14 00:50:40,121 | Test data size: 1771
+2026-10-14 00:50:40,121 | =====> Building model...
+2026-10-14 00:50:41,377 | ===> Checkpoint '/workspace/Yuzhe_Yang_Home_Test/skyfinder-dir/checkpoint/core5_90ep/vanilla/ckpt.best.pth.tar' loaded (epoch [89]), testing...
+2026-10-14 00:50:47,961 | Test: [0/7]	Time  6.582 ( 6.582)	Loss (MSE) 46.642 (46.642)	Loss (L1) 5.380 (5.380)
+2026-10-14 00:50:50,483 |  * Overall: MSE 38.890	L1 4.733	G-Mean 2.996
+2026-10-14 00:50:50,484 |  * Many: MSE 28.097	L1 4.053	G-Mean 2.580
+2026-10-14 00:50:50,484 |  * Medium: MSE 67.637	L1 6.758	G-Mean 4.928
+2026-10-14 00:50:50,485 |  * Few: MSE 134.819	L1 10.311	G-Mean 9.075
+2026-10-14 00:50:50,485 |  * Zero: MSE 306.058	L1 17.475	G-Mean 17.456
+2026-10-14 00:50:50,540 | Test predictions: /workspace/Yuzhe_Yang_Home_Test/outputs/core5_90ep_test/vanilla/test_predictions.csv
+2026-10-14 00:50:50,545 | Test metrics: /workspace/Yuzhe_Yang_Home_Test/outputs/core5_90ep_test/vanilla/test_metrics.json
+2026-10-14 00:50:50,911 | generated new fontManager
+2026-10-14 00:50:52,111 | Result artifact: /workspace/Yuzhe_Yang_Home_Test/outputs/core5_90ep_test/vanilla/test_group_metrics.csv
+2026-10-14 00:50:52,112 | Result artifact: /workspace/Yuzhe_Yang_Home_Test/outputs/core5_90ep_test/vanilla/test_bin_metrics.csv
+2026-10-14 00:50:52,112 | Result artifact: /workspace/Yuzhe_Yang_Home_Test/outputs/core5_90ep_test/vanilla/test_camera_metrics.csv
+2026-10-14 00:50:52,113 | Result artifact: /workspace/Yuzhe_Yang_Home_Test/outputs/core5_90ep_test/vanilla/test_top_errors.csv
+2026-10-14 00:50:52,113 | Result artifact: /workspace/Yuzhe_Yang_Home_Test/outputs/core5_90ep_test/vanilla/prediction_scatter.png
+2026-10-14 00:50:52,113 | Result artifact: /workspace/Yuzhe_Yang_Home_Test/outputs/core5_90ep_test/vanilla/mae_by_temperature_bin.png
+2026-10-14 00:50:52,114 | Result artifact: /workspace/Yuzhe_Yang_Home_Test/outputs/core5_90ep_test/vanilla/shot_metrics.png
+2026-10-14 00:50:52,114 | Result artifact: /workspace/Yuzhe_Yang_Home_Test/outputs/core5_90ep_test/vanilla/results_manifest.json

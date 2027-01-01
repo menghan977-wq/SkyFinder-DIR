@@ -1,0 +1,83 @@
+{
+  "run_name": "sqinv",
+  "method": "sqinv",
+  "metrics": {
+    "overall": {
+      "mse": 30.900343701638857,
+      "l1": 4.196326648091812,
+      "gmean": 2.6285486221313477
+    },
+    "many": {
+      "mse": 26.451601959811907,
+      "l1": 3.9067942762019108,
+      "gmean": 2.4744567159349424
+    },
+    "medium": {
+      "mse": 42.82951982035659,
+      "l1": 4.963203980220304,
+      "gmean": 3.031012687681371
+    },
+    "few": {
+      "mse": 70.84117576839948,
+      "l1": 6.806786606951458,
+      "gmean": 4.769991923239786
+    },
+    "zero": {
+      "mse": 123.68458938598633,
+      "l1": 10.695995330810547,
+      "gmean": 10.293107970024701
+    }
+  },
+  "args": {
+    "lds": false,
+    "lds_kernel": "gaussian",
+    "lds_ks": 9,
+    "lds_sigma": 1,
+    "fds": false,
+    "fds_kernel": "gaussian",
+    "fds_ks": 9,
+    "fds_sigma": 1,
+    "start_update": 0,
+    "start_smooth": 1,
+    "bucket_num": 79,
+    "bucket_start": 0,
+    "fds_mmt": 0.9,
+    "reweight": "sqrt_inv",
+    "retrain_fc": false,
+    "dataset": "skyfinder",
+    "data_dir": "/workspace/Yuzhe_Yang_Home_Test/data",
+    "csv_path": "/workspace/Yuzhe_Yang_Home_Test/skyfinder-dir/data/skyfinder.csv",
+    "train_csv_path": "",
+    "model": "resnet50",
+    "store_root": "/workspace/Yuzhe_Yang_Home_Test/skyfinder-dir/checkpoint/core5_90ep",
+    "store_name": "sqinv",
+    "run_name": "sqinv",
+    "overwrite": false,
+    "gpu": null,
+    "device": "cuda",
+    "optimizer": "adam",
+    "loss": "l1",
+    "lr": 0.001,
+    "epoch": 90,
+    "momentum": 0.9,
+    "weight_decay": 0.0001,
+    "schedule": [
+      60,
+      80
+    ],
+    "batch_size": 256,
+    "print_freq": 10,
+    "img_size": 224,
+    "workers": 8,
+    "seed": 0,
+    "resume": "/workspace/Yuzhe_Yang_Home_Test/skyfinder-dir/checkpoint/core5_90ep/sqinv/epochs/epoch_0077.pth.tar",
+    "allow_schedule_change": false,
+    "pretrained": "",
+    "evaluate": false,
+    "statistical_baselines": false,
+    "baseline_output": "./data/statistical_baseline_results.csv",
+    "augment": true,
+    "start_epoch": 77,
+    "best_loss": 4.420658326970192
+  }
+}

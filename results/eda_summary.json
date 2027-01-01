@@ -1,0 +1,42 @@
+{
+  "verified_samples": 81046,
+  "camera_count": 47,
+  "temperature_c": {
+    "min": -27.2,
+    "max": 50.0,
+    "mean": 14.021296547639611,
+    "median": 14.6,
+    "std": 10.194836299605376,
+    "p01": -9.0,
+    "p05": -3.0,
+    "p95": 29.4,
+    "p99": 36.0,
+    "freedman_diaconis_width": 0.679365469037902
+  },
+  "sample_count_by_camera": {
+    "min": 175,
+    "median": 1601.0,
+    "max": 4091
+  },
+  "date_range": {
+    "min": "2011-01-12T00:40:01",
+    "max": "2014-10-25T06:43:04"
+  },
+  "extremes": {
+    "cold_le_minus10_c_count": 765,
+    "cold_camera_count": 22,
+    "cold_top3_camera_share": 0.6183006535947713,
+    "hot_ge_35_c_count": 1097,
+    "hot_camera_count": 21,
+    "hot_top3_camera_share": 0.7775752051048314
+  },
+  "association_eta_squared": {
+    "camera": 0.32198961735023623,
+    "capture_month": 0.37007704119157586,
+    "day_night_proxy": 0.017648210899157322
+  },
+  "day_night_proxy_counts": {
+    "day": 49571,
+    "night": 31475
+  }
+}
